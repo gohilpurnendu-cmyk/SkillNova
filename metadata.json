@@ -1,0 +1,11 @@
+{
+  "name": "SkillNova",
+  "description": "SkillNova — AI-Powered Adaptive Skill Assessment, Examination & Performance Intelligence Platform with Secure Authentication, Multi-Subject Assessments, Real-Time Analytics, Adaptive Evaluation, and Verified Results.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
